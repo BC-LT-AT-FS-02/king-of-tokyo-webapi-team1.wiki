@@ -3,6 +3,9 @@
 1. <a href="#about">What is KOT WebAPI for?</a>
 1. <a href="#develop">Development Technologies</a>
 1. <a href="#branching">Branching Strategies</a>
+1. <a href="#ci">Continuous Integration</a>
+1. <a href="#workflow">Workflow</a>
+1. <a href="#runners">Runners</a>
 
 <a name="what" />
 
@@ -30,3 +33,15 @@ In the game, players roll dice to determine the actions they can take on their t
 <a name="branching" />
 
 ## Branching Strategies
+
+<a name="ci" />
+
+## Continuous Integration
+
+<a name="workflow" />
+
+## Workflow
+
+<a name="runners" />
+
+## Runners
