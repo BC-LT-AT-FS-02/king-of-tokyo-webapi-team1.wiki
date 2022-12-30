@@ -2,6 +2,7 @@
 1. <a href="#what">What is King of Tokyo?</a>
 1. <a href="#about">What is KOT WebAPI for?</a>
 1. <a href="#develop">Development Technologies</a>
+1. <a href="#branching">Branching Strategies</a>
 
 <a name="what" />
 
@@ -25,3 +26,7 @@ In the game, players roll dice to determine the actions they can take on their t
 ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+
+<a name="branching" />
+
+## Branching Strategies
