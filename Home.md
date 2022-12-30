@@ -24,11 +24,25 @@ In the game, players roll dice to determine the actions they can take on their t
 
 <a name="develop" />
 
-## Development Technologies
+## Technologies used
+### Development
 [![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
 [![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)](https://dotnet.microsoft.com/en-us/learn)
+[![VsCode](https://img.shields.io/badge/-VS%20Code-5C2D91?logo=visual%20studio&logoColor=white)](https://code.visualstudio.com)
 [![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)](https://www.postman.com)
 [![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)](https://www.mongodb.com/docs/)
+[![xUnit](https://img.shields.io/badge/-xUnit-black?logo=Proxmox&logoColor=white)](https://xunit.net)
+
+### Operations
+[![SonarCloud](https://img.shields.io/badge/-Sonar%20Cloud-FD3456?logo=Sonar&logoColor=white)](https://www.sonarsource.com/products/sonarcloud/)
+[![Github](https://img.shields.io/badge/-Github-181717?logo=Github&logoColor=white)](https://github.com)
+[![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Virtual Box](https://img.shields.io/badge/-VirtualBox-183A61?logo=VirtualBox&logoColor=white)](https://www.virtualbox.org)
+[![Vagrant](https://img.shields.io/badge/-Vagrant-1868F2?logo=Vagrant&logoColor=white)](https://www.vagrantup.com)
+[![Docker](https://img.shields.io/badge/-docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com)
+[![NuGet](https://img.shields.io/badge/-nuget-004880?logo=nuget&logoColor=white)](https://www.nuget.org)
+[![AWS](https://img.shields.io/badge/-Amazon%20AWS-232F3E?logo=amazon%20aws&logoColor=white)](https://aws.amazon.com)
+[![UBUNTU](https://img.shields.io/badge/-Ubuntu-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com)
 
 <a name="branching" />
 
