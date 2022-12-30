@@ -1,6 +1,7 @@
 ![King of Tokyo Banner](https://i.imgur.com/uGHNVfR.png)
 1. <a href="#what">What is King of Tokyo?</a>
-1. <a href="config">Configuration</a>
+1. <a href="#config">Configuration</a>
+1. <a href="#workflow">Workflow Overview</a>
 
 <a name="what" />
 
@@ -12,3 +13,9 @@ In the game, players roll dice to determine the actions they can take on their t
 <a href="config" />
 
 ## Configuration
+Lorem ipsum
+
+<a href="workflow" />
+
+## Workflow Overview
+Lorem ipsum
