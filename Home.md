@@ -1,6 +1,6 @@
 ![King of Tokyo Banner](https://i.imgur.com/uGHNVfR.png)
 1. <a href="#what">What is King of Tokyo?</a>
-1. <a href="#config">Configuration</a>
+1. <a href="#about">What is KOT WebAPI for?</a>
 1. <a href="#workflow">Workflow Overview</a>
 
 <a name="what" />
@@ -12,10 +12,11 @@ In the game, players roll dice to determine the actions they can take on their t
 
 [Click here to go to the rulebook](https://cdn.shopify.com/s/files/1/0049/3351/7425/files/KOT2-rulebook_EN.pdf?1387)
 
-<a name="config" />
+<a name="about" />
 
-## Configuration
-Lorem ipsum
+## What is KOT WebAPI for?
+* Rest API created with ASP.NET Web API.
+* Implements initial services and controllers for the game.
 
 <a name="workflow" />
 
