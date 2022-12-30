@@ -77,3 +77,15 @@ The main idea behind this model is keeping the main code in a constant deployabl
 <br>
 
 ## Runners
+A runner is a piece of software that is active on a particular computer. Windows, macOS, and Linux are just a few of the systems on which a runner can be installed.
+
+A runner can be used to execute tasks for any GitHub repository linked to a GitHub Actions workflow once it has been deployed and configured. The runner will be asked to do the actions listed in the workflow file when a workflow is activated. The tasks will then be carried out by the runner, who will also supply the input and output required for each stage of the workflow.
+
+We used two types of runners:
+
+**Self-hosted runner** - You can use a specific kind of runner called a self-hosted runner to perform your jobs on your own hardware. They allow you to use your own resources to run jobs rather than relying on the platform's common runner pool, expanding the functionality of a continuous integration and delivery (CI/CD) platform like GitHub Actions.
+<br>
+
+**GitHub runner** - Enables you to carry out operations like creating and testing code. As long as the repository is linked to a GitHub Actions workflow, you can use the GitHub runner to carry out actions for any GitHub repository to which you have access.
+
+GitHub Runner supports performing tasks concurrently across several machines and is built to be highly scalable. With no need to set up and maintain your own build infrastructure, you can create and test code rapidly and effectively.
