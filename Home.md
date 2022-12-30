@@ -1,5 +1,6 @@
 ![King of Tokyo Banner](https://i.imgur.com/uGHNVfR.png)
 1. <a href="#what">What is King of Tokyo?</a>
+1. <a href="config">Configuration</a>
 
 <a name="what" />
 
@@ -7,3 +8,7 @@
 King of Tokyo is a tabletop game for 2 to 6 players, designed by Richard Garfield and published by Iello. It is a fast-paced, dice-rolling game in which players take on the role of giant monsters, battling it out to become the supreme ruler of Tokyo.
 
 In the game, players roll dice to determine the actions they can take on their turn. These actions include attacking other players, healing themselves, or gaining energy cubes, which can be used to purchase powerful cards that give the player special abilities. The first player to reach 20 victory points or be the last monster standing wins the game.
+
+<a href="config" />
+
+## Configuration
