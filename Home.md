@@ -1,1 +1,1 @@
-![King of Tokyo Banner](blob:https://imgur.com/cebe70c6-6c80-4c6e-9db7-17f11115467d)
+![King of Tokyo Banner](https://i.imgur.com/uGHNVfR.png)
