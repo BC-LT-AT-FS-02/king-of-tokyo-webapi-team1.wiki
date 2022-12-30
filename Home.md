@@ -1,7 +1,7 @@
 ![King of Tokyo Banner](https://i.imgur.com/uGHNVfR.png)
 1. <a href="#what">What is King of Tokyo?</a>
 1. <a href="#about">What is KOT WebAPI for?</a>
-1. <a href="#workflow">Workflow Overview</a>
+1. <a href="#develop">Development Technologies</a>
 
 <a name="what" />
 
@@ -18,7 +18,8 @@ In the game, players roll dice to determine the actions they can take on their t
 * Rest API created with ASP.NET Web API.
 * Implements initial services and controllers for the game.
 
-<a name="workflow" />
+<a name="develop" />
 
-## Workflow Overview
-Lorem ipsum
+## Development Technologies
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
+![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
