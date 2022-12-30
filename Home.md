@@ -8,6 +8,7 @@
 1. <a href="#runners">Runners</a>
 
 <a name="what" />
+<br>
 
 ## What Is King of Tokyo?
 King of Tokyo is a tabletop game for 2 to 6 players, designed by Richard Garfield and published by Iello. It is a fast-paced, dice-rolling game in which players take on the role of giant monsters, battling it out to become the supreme ruler of Tokyo.
@@ -17,12 +18,14 @@ In the game, players roll dice to determine the actions they can take on their t
 [Click here to go to the rulebook](https://cdn.shopify.com/s/files/1/0049/3351/7425/files/KOT2-rulebook_EN.pdf?1387)
 
 <a name="about" />
+<br>
 
 ## What is KOT WebAPI for?
 * Rest API created with ASP.NET Web API.
 * Implements initial services and controllers for the game.
 
 <a name="develop" />
+<br>
 
 ## Technologies used
 ### Development
@@ -46,6 +49,7 @@ In the game, players roll dice to determine the actions they can take on their t
 [![UBUNTU](https://img.shields.io/badge/-Ubuntu-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com)
 
 <a name="branching" />
+<br>
 
 ## Branching Strategies
 
@@ -60,13 +64,16 @@ Our developers create feature branches that should contain work on new features 
 The main idea behind this model is keeping the main code in a constant deployable state and support continuous integration and continuous delivery processes. 
 
 <a name="ci" />
+<br>
 
 ## Continuous Integration
 
 <a name="workflow" />
+<br>
 
 ## Workflow
 
 <a name="runners" />
+<br>
 
 ## Runners
