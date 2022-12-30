@@ -10,6 +10,8 @@ King of Tokyo is a tabletop game for 2 to 6 players, designed by Richard Garfiel
 
 In the game, players roll dice to determine the actions they can take on their turn. These actions include attacking other players, healing themselves, or gaining energy cubes, which can be used to purchase powerful cards that give the player special abilities. The first player to reach 20 victory points or be the last monster standing wins the game.
 
+[Click here to go to the rulebook](https://cdn.shopify.com/s/files/1/0049/3351/7425/files/KOT2-rulebook_EN.pdf?1387)
+
 <a name="config" />
 
 ## Configuration
