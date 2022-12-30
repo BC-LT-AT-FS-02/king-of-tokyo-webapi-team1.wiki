@@ -4,6 +4,6 @@
 <a name="what" />
 
 ## What Is King of Tokyo?
-King of Tokyo is a 2-6 multiplayer gameboard designed by Richard Garfield.
+King of Tokyo is a tabletop game for 2 to 6 players, designed by Richard Garfield and published by Iello. It is a fast-paced, dice-rolling game in which players take on the role of giant monsters, battling it out to become the supreme ruler of Tokyo.
 
-In King of Tokyo, you play mutant monsters, gigantic robots, and strange aliens—all of whom are destroying Tokyo and whacking each other to become the one and only King of Tokyo.​
+In the game, players roll dice to determine the actions they can take on their turn. These actions include attacking other players, healing themselves, or gaining energy cubes, which can be used to purchase powerful cards that give the player special abilities. The first player to reach 20 victory points or be the last monster standing wins the game.
