@@ -36,7 +36,7 @@ In the game, players roll dice to determine the actions they can take on their t
 [![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white)](https://www.postman.com)
 [![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/docs/)
 [![xUnit](https://img.shields.io/badge/-xUnit-black?logo=Proxmox&logoColor=white)](https://xunit.net)
-[![Moq](https://img.shields.io/badge/-Moq-yellow?logo=makerbot&logoColor=white)](https://github.com/moq/moq4)
+[![Moq](https://img.shields.io/badge/-Moq-black?logo=makerbot&logoColor=yellow)](https://github.com/moq/moq4)
 
 ### Operations
 [![SonarCloud](https://img.shields.io/badge/-Sonar%20Cloud-FD3456?logo=Sonar&logoColor=white)](https://www.sonarsource.com/products/sonarcloud/)
