@@ -81,6 +81,7 @@ The main idea behind this model is keeping the main code in a constant deployabl
 ## Workflow
 Since we're using GitHub as our versioning and hosting software, we are using GitHub Actions to run our workflow.
 The project is relatively small and the workflow is not that lengthy, for this reason, Team 1 decide to split the workflow into two separate files that runs two separate actions.
+
 One runs on GitHub's hosted runner and is triggered when a new pull request is opened or when code is pushed to the `main` branch. The workflow consists of a single job with a number of steps that are run on an Ubuntu machine.
 
 The steps in the job perform the following tasks:
