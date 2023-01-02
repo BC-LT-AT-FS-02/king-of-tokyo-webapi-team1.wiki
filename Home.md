@@ -15,7 +15,7 @@ King of Tokyo is a tabletop game for 2 to 6 players, designed by Richard Garfiel
 
 In the game, players roll dice to determine the actions they can take on their turn. These actions include attacking other players, healing themselves, or gaining energy cubes, which can be used to purchase powerful cards that give the player special abilities. The first player to reach 20 victory points or be the last monster standing wins the game.
 
-[Click here to go to the rulebook](https://cdn.shopify.com/s/files/1/0049/3351/7425/files/KOT2-rulebook_EN.pdf?1387)
+[Click here](https://cdn.shopify.com/s/files/1/0049/3351/7425/files/KOT2-rulebook_EN.pdf?1387) to go to the rulebook.
 
 <a name="about" />
 <br>
@@ -23,6 +23,8 @@ In the game, players roll dice to determine the actions they can take on their t
 ## What is KOT WebAPI for?
 The KOT project is a REST API service that contains among other things, `models`, `services`, and `controllers` that allows to setup and configure a King of Tokyo board game based on the pre existing rules.
 Some of the REST API endpoints are: 'Monster', 'Player', 'Game', and more, where it's possible to retrieve, post, update, or delete data from the cloud hosted database.
+
+[Click here](https://github.com/BC-LT-AT-FS-02/king-of-tokyo-webapi-team1) to check the API implementation and Team 1's CI workflow.
 
 <a name="develop" />
 <br>
@@ -56,7 +58,7 @@ Some of the REST API endpoints are: 'Monster', 'Player', 'Game', and more, where
 
 ## Branching Strategies
 
-Branching strategy: **Github Flow**
+[**Github Flow**](https://docs.github.com/en/get-started/quickstart/github-flow)
 
 We decided to use the GitHub Flow branching strategy because we needed a simple workflow that allows a small team like ours to manage the work and our development process. As the application doesn't require to support multiple versions, this flow is a perfect fit for our need.
 
