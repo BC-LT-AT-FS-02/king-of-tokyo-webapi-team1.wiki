@@ -21,8 +21,8 @@ In the game, players roll dice to determine the actions they can take on their t
 <br>
 
 ## What is KOT WebAPI for?
-* Rest API created with ASP.NET Web API.
-* Implements initial services and controllers for the game.
+The KOT project is a REST API service that contains among other things, `models`, `services`, and `controllers` that allows to setup and configure a King of Tokyo board game based on the pre existing rules.
+Some of the REST API endpoints are: 'Monster', 'Player', 'Game', and more, where it's possible to retrieve, post, update, or delete data from the cloud hosted database.
 
 <a name="develop" />
 <br>
