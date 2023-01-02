@@ -1,7 +1,7 @@
 ![King of Tokyo Banner](https://i.imgur.com/uGHNVfR.png)
 1. <a href="#what">What is King of Tokyo?</a>
 1. <a href="#about">What is KOT WebAPI for?</a>
-1. <a href="#develop">Development Technologies</a>
+1. <a href="#develop">Technologies we used</a>
 1. <a href="#branching">Branching Strategies</a>
 1. <a href="#ci">Continuous Integration</a>
 1. <a href="#workflow">Workflow</a>
