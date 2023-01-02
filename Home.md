@@ -1,4 +1,6 @@
 [![King of Tokyo Banner](https://i.imgur.com/uGHNVfR.png)](https://en.boardgamearena.com/gamepanel?game=kingoftokyo)
+<br>
+<sub>Click on the banner to go to the King of Tokyo Board Game Arena website</sub>
 1. <a href="#what">What is King of Tokyo?</a>
 1. <a href="#about">What is KOT WebAPI for?</a>
 1. <a href="#develop">Technologies used</a>
