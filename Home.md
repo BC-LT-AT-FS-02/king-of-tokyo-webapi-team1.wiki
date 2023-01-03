@@ -30,6 +30,9 @@ The REST API contains 'Monster', 'Player', 'Game', and more, where it's possible
 
 <a name="develop" />
 <br>
+
+## Technologies
+
 ### Development
 [![C#](https://img.shields.io/badge/-C%23-5C2D91?logo=c-sharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
 [![.Net](https://img.shields.io/badge/-.NET-yellow?logo=.net&logoColor=white)](https://dotnet.microsoft.com/en-us/learn)
