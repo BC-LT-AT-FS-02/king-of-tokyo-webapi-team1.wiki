@@ -16,6 +16,8 @@ DevOps is a set of practices that aims to bridge the gap between development and
 
 ## Practices
 
+![DevOps Best Practices](https://pimages.toolbox.com/wp-content/uploads/2021/08/26123646/Top-DevOps-Best-Practices-for-2021.png)
+
 There are many practices that are associated with DevOps, but some common ones include:
 
 1. Continuous integration and continuous delivery (CI/CD) - This involves the automation of the build, test, and deployment process to enable rapid, reliable delivery of software updates.
