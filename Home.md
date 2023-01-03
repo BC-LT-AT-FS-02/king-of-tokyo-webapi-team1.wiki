@@ -4,9 +4,6 @@
 1. <a href="#what">What is King of Tokyo?</a>
 1. <a href="#about">What is KOT WebAPI for?</a>
 1. <a href="#develop">Technologies used</a>
-1. <a href="#ci">Continuous Integration</a>
-1. <a href="#workflow">Workflow</a>
-1. <a href="#runners">Runners</a>
 
 <a name="what" />
 <br>
@@ -53,9 +50,3 @@ The REST API contains 'Monster', 'Player', 'Game', and more, where it's possible
 [![SonarCloud](https://img.shields.io/badge/-Sonar%20Cloud-FD3456?logo=Sonar&logoColor=white)](https://www.sonarsource.com/products/sonarcloud/)
 [![NuGet](https://img.shields.io/badge/-nuget-004880?logo=nuget&logoColor=white)](https://www.nuget.org)
 [![AWS](https://img.shields.io/badge/-Amazon%20AWS-232F3E?logo=amazon%20aws&logoColor=white)](https://aws.amazon.com)
-
-<a name="ci" />
-<br>
-
-## Continuous Integration
-Continuous integration (CI) is a software development practice where developers regularly merge their code changes into a central repository, and automated builds and tests are run on the resulting changes. In a game project using C#, you can use CI to ensure that code changes don't break the build and that the game continues to work as intended.
