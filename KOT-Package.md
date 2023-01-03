@@ -17,6 +17,8 @@ You can get the KOT Package by clicking [_here_](https://www.nuget.org/packages/
 or 
 
 ```
-dotnet add package 
+dotnet add package Team1.King.Of.Tokyo.WebApi --version 1.0.0
 ```
+
+![NuGet](https://i.imgur.com/Xa04CcX.png)
 
