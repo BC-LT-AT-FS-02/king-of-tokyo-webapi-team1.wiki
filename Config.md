@@ -21,6 +21,7 @@ Our developers create feature branches that should contain work on new features 
 The main idea behind this model is keeping the main code in a constant deployable state and support continuous integration and continuous delivery processes. 
 
 <a name="about" />
+
 ## Virtual Machine Setup
 <br>
 Virtual machines allow a team to build, test, and deploy code within simulated environments without wasting computing resources. The benefits of virtualization include: More agility, flexibility, and scalability during development. For our project we are configuring Ubuntu in our VM.
