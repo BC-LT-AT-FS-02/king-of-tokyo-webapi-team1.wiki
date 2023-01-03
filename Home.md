@@ -4,7 +4,6 @@
 1. <a href="#what">What is King of Tokyo?</a>
 1. <a href="#about">What is KOT WebAPI for?</a>
 1. <a href="#develop">Technologies used</a>
-1. <a href="#branching">Branching Strategies</a>
 1. <a href="#ci">Continuous Integration</a>
 1. <a href="#workflow">Workflow</a>
 1. <a href="#runners">Runners</a>
@@ -54,21 +53,6 @@ The REST API contains 'Monster', 'Player', 'Game', and more, where it's possible
 [![SonarCloud](https://img.shields.io/badge/-Sonar%20Cloud-FD3456?logo=Sonar&logoColor=white)](https://www.sonarsource.com/products/sonarcloud/)
 [![NuGet](https://img.shields.io/badge/-nuget-004880?logo=nuget&logoColor=white)](https://www.nuget.org)
 [![AWS](https://img.shields.io/badge/-Amazon%20AWS-232F3E?logo=amazon%20aws&logoColor=white)](https://aws.amazon.com)
-
-<a name="branching" />
-<br>
-
-## Branching Strategies
-
-[**Github Flow**](https://docs.github.com/en/get-started/quickstart/github-flow)
-
-We decided to use the GitHub Flow branching strategy because we needed a simple workflow that allows a small team like ours to manage the work and our development process. As the application doesn't require to support multiple versions, this flow is a perfect fit for our need.
-
-In this strategy, we started off with the main branch that contains our production code.
-
-Our developers create feature branches that should contain work on new features or bug fixes and that will be merged back into the main branch when the work is finished and properly reviewed. Once they are merged, these features branches will be deleted from the repository.
-
-The main idea behind this model is keeping the main code in a constant deployable state and support continuous integration and continuous delivery processes. 
 
 <a name="ci" />
 <br>
