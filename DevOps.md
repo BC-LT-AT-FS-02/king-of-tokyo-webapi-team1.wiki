@@ -31,3 +31,5 @@ There are many practices that are associated with DevOps, but some common ones i
 1. Collaboration and communication - DevOps emphasizes the importance of collaboration and communication between development and operations teams, and encourages the use of tools that facilitate this collaboration.
 
 1. Culture of experimentation and learning - DevOps encourages a culture of experimentation and continuous learning, in which teams are encouraged to try new approaches and technologies, and to learn from successes and failures.
+
+![DevOps Implementation](https://blog.contus.com/wp-content/uploads/2019/09/devops-implementation.png)
