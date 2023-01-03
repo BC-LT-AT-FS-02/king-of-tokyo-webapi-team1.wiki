@@ -13,7 +13,7 @@ For .NET (including .NET Core), the Microsoft-supported mechanism for sharing co
 
 Every NuGet package has a manifest that describes the package's contents and dependencies. In the final package, the manifest is a .nuspec file, which uses the NuGet metadata properties you include in the project file. 
 ## KOT Package
-You can get the KOT Package by clicking [_here_](https://www.nuget.org/packages/BC.LT.AT.FS.02.Team2.King.Of.Tokyo.WebAPI) 
+You can get the KOT Package by clicking [_here_](https://www.nuget.org/packages/Team1.King.Of.Tokyo.WebApi/) 
 or 
 
 ```
