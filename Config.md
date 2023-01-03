@@ -2,6 +2,10 @@
 <br>
 <sub>Click on the banner to go to the King of Tokyo Board Game Arena website</sub>
 
+1. <a href="#branching">Branching Strategies</a>
+1. <a href="#about">Virtual Machine Setup</a>
+
+<a name="branching" />
 ## Branching Strategies
 
 [**Github Flow**](https://docs.github.com/en/get-started/quickstart/github-flow)
@@ -14,6 +18,7 @@ Our developers create feature branches that should contain work on new features 
 
 The main idea behind this model is keeping the main code in a constant deployable state and support continuous integration and continuous delivery processes. 
 
+<a name="about" />
 ## Virtual Machine Setup
 <br>
 Virtual machines allow a team to build, test, and deploy code within simulated environments without wasting computing resources. The benefits of virtualization include: More agility, flexibility, and scalability during development. For our project we are configuring Ubuntu in our VM.
