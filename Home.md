@@ -74,6 +74,7 @@ The main idea behind this model is keeping the main code in a constant deployabl
 <br>
 
 ## Continuous Integration
+Continuous integration (CI) is a software development practice where developers regularly merge their code changes into a central repository, and automated builds and tests are run on the resulting changes. In a game project using C#, you can use CI to ensure that code changes don't break the build and that the game continues to work as intended.
 
 <a name="workflow" />
 <br>
