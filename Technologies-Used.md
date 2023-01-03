@@ -2,24 +2,3 @@
 <br>
 <sub>Click on the banner to go to the King of Tokyo Board Game Arena website</sub>
 
-### Development
-[![C#](https://img.shields.io/badge/-C%23-5C2D91?logo=c-sharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
-[![.Net](https://img.shields.io/badge/-.NET-yellow?logo=.net&logoColor=white)](https://dotnet.microsoft.com/en-us/learn)
-[![VsCode](https://img.shields.io/badge/-VS%20Code-5C2D91?logo=visual%20studio&logoColor=white)](https://code.visualstudio.com)
-[![xUnit](https://img.shields.io/badge/-xUnit-black?logo=Proxmox&logoColor=white)](https://xunit.net)
-[![Moq](https://img.shields.io/badge/-Moq-black?logo=makerbot&logoColor=yellow)](https://github.com/moq/moq4)
-[![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white)](https://www.mongodb.com/docs/)
-[![Swagger](https://img.shields.io/badge/-Swagger-85EA2D?logo=swagger&logoColor=black)](https://swagger.io)
-[![Postman](https://img.shields.io/badge/-Postman-FF6C37?logo=postman&logoColor=white)](https://www.postman.com)
-
-### Operations
-[![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)](https://git-scm.com)
-[![Github](https://img.shields.io/badge/-Github-181717?logo=Github&logoColor=white)](https://github.com)
-[![GitHub Actions](https://img.shields.io/badge/-Github%20Actions-2088FF?logo=Github%20Actions&logoColor=white)](https://github.com/features/actions)
-[![UBUNTU](https://img.shields.io/badge/-Ubuntu-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com)
-[![Virtual Box](https://img.shields.io/badge/-VirtualBox-183A61?logo=VirtualBox&logoColor=white)](https://www.virtualbox.org)
-[![Vagrant](https://img.shields.io/badge/-Vagrant-1868F2?logo=Vagrant&logoColor=white)](https://www.vagrantup.com)
-[![Docker](https://img.shields.io/badge/-docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com)
-[![SonarCloud](https://img.shields.io/badge/-Sonar%20Cloud-FD3456?logo=Sonar&logoColor=white)](https://www.sonarsource.com/products/sonarcloud/)
-[![NuGet](https://img.shields.io/badge/-nuget-004880?logo=nuget&logoColor=white)](https://www.nuget.org)
-[![AWS](https://img.shields.io/badge/-Amazon%20AWS-232F3E?logo=amazon%20aws&logoColor=white)](https://aws.amazon.com)
