@@ -6,6 +6,8 @@
 1. <a href="#about">Virtual Machine Setup</a>
 
 <a name="branching" />
+
+
 ## Branching Strategies
 
 [**Github Flow**](https://docs.github.com/en/get-started/quickstart/github-flow)
