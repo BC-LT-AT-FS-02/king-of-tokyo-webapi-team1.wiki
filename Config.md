@@ -26,6 +26,9 @@ The main idea behind this model is keeping the main code in a constant deployabl
 
 ## Virtual Machine Setup
 <br>
+
+![Vagrant + VirtualBox + Ubuntu](https://miro.medium.com/max/1184/1*l-FP2teGfsL49oda9fjKCg.png)
+
 Virtual machines allow a team to build, test, and deploy code within simulated environments without wasting computing resources. The benefits of virtualization include: More agility, flexibility, and scalability during development. For our project we are configuring Ubuntu in our VM.
 
 - Prerequisites:
