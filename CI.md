@@ -5,6 +5,17 @@ Before going in depth into each flow we must understand what is CI and it's doma
 Continuous integration could be briefly defined as a practice were the code will be integrated **automatically** as frequently as possible in a software project.
 In order to achieve this a set of automated sub-processes have to be created to validate the functionality of the code in terms of quality following a set of rules that have been previously defined. **This is the first step in a continuous development process.**
 
+### CI Elements
+The most common elements of a CI process include:
+
+A version control system, such as Git, to manage and track code changes.
+An automated build system to compile and test the code.
+A code repository, such as GitHub or GitLab, to store the code and track changes.
+An automated testing system to ensure that the code is working correctly.
+A way to deploy the code, such as a staging or production environment.
+Tools to monitor the build process and track build status.
+A way to roll back changes if necessary.
+
 ### CI steps
 In this project the automation domain will cover the following steps:
 
