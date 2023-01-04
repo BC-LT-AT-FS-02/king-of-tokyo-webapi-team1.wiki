@@ -7,6 +7,8 @@ In order to achieve this a set of automated sub-processes have to be created to 
 
 ### CI Elements
 
+![CI Elements](https://www.pagerduty.com/wp-content/uploads/2020/01/continuous-integration-2.png)
+
 ### Operations
 [![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)](https://git-scm.com)
 [![Github](https://img.shields.io/badge/-Github-181717?logo=Github&logoColor=white)](https://github.com)
