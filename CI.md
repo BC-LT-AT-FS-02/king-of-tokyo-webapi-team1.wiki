@@ -6,6 +6,9 @@ Continuous integration could be briefly defined as a practice were the code will
 In order to achieve this a set of automated sub-processes have to be created to validate the functionality of the code in terms of quality following a set of rules that have been previously defined. **This is the first step in a continuous development process.**
 
 ### CI Elements
+
+![CI Elements](https://www.pagerduty.com/wp-content/uploads/2020/01/continuous-integration-2.png)
+
 The most common elements of a CI process include:
 
 A version control system, such as Git, to manage and track code changes.
