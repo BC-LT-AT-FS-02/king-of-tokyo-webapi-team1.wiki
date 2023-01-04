@@ -7,23 +7,17 @@ In order to achieve this a set of automated sub-processes have to be created to 
 
 ### CI Elements
 
-![CI Elements](https://www.pagerduty.com/wp-content/uploads/2020/01/continuous-integration-2.png)
-
-The most common elements of a CI process include:
-
-* A version control system, such as Git, to manage and track code changes.
-
+### Operations
 [![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)](https://git-scm.com)
-
-* An automated build system to compile and test the code.
-* A code repository, such as GitHub or GitLab, to store the code and track changes.
-
 [![Github](https://img.shields.io/badge/-Github-181717?logo=Github&logoColor=white)](https://github.com)
-
-* An automated testing system to ensure that the code is working correctly.
-* A way to deploy the code, such as a staging or production environment.
-* Tools to monitor the build process and track build status.
-* A way to roll back changes if necessary.
+[![GitHub Actions](https://img.shields.io/badge/-Github%20Actions-2088FF?logo=Github%20Actions&logoColor=white)](https://github.com/features/actions)
+[![UBUNTU](https://img.shields.io/badge/-Ubuntu-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com)
+[![Virtual Box](https://img.shields.io/badge/-VirtualBox-183A61?logo=VirtualBox&logoColor=white)](https://www.virtualbox.org)
+[![Vagrant](https://img.shields.io/badge/-Vagrant-1868F2?logo=Vagrant&logoColor=white)](https://www.vagrantup.com)
+[![Docker](https://img.shields.io/badge/-docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com)
+[![SonarCloud](https://img.shields.io/badge/-Sonar%20Cloud-FD3456?logo=Sonar&logoColor=white)](https://www.sonarsource.com/products/sonarcloud/)
+[![NuGet](https://img.shields.io/badge/-nuget-004880?logo=nuget&logoColor=white)](https://www.nuget.org)
+[![AWS](https://img.shields.io/badge/-Amazon%20AWS-232F3E?logo=amazon%20aws&logoColor=white)](https://aws.amazon.com)
 
 ### CI steps
 In this project the automation domain will cover the following steps:
