@@ -11,13 +11,19 @@ In order to achieve this a set of automated sub-processes have to be created to 
 
 The most common elements of a CI process include:
 
-1. A version control system, such as Git, to manage and track code changes.
-1. An automated build system to compile and test the code.
-1. A code repository, such as GitHub or GitLab, to store the code and track changes.
-1. An automated testing system to ensure that the code is working correctly.
-1. A way to deploy the code, such as a staging or production environment.
-1. Tools to monitor the build process and track build status.
-1. A way to roll back changes if necessary.
+* A version control system, such as Git, to manage and track code changes.
+
+[![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)](https://git-scm.com)
+
+* An automated build system to compile and test the code.
+* A code repository, such as GitHub or GitLab, to store the code and track changes.
+
+[![Github](https://img.shields.io/badge/-Github-181717?logo=Github&logoColor=white)](https://github.com)
+
+* An automated testing system to ensure that the code is working correctly.
+* A way to deploy the code, such as a staging or production environment.
+* Tools to monitor the build process and track build status.
+* A way to roll back changes if necessary.
 
 ### CI steps
 In this project the automation domain will cover the following steps:
