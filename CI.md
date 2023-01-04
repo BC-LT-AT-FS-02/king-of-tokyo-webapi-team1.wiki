@@ -12,6 +12,8 @@ In order to achieve this a set of automated sub-processes have to be created to 
 [![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)](https://git-scm.com)
 [![Github](https://img.shields.io/badge/-Github-181717?logo=Github&logoColor=white)](https://github.com)
 [![GitHub Actions](https://img.shields.io/badge/-Github%20Actions-2088FF?logo=Github%20Actions&logoColor=white)](https://github.com/features/actions)
+[![.Net](https://img.shields.io/badge/-.NET-yellow?logo=.net&logoColor=white)](https://dotnet.microsoft.com/en-us/learn)
+[![xUnit](https://img.shields.io/badge/-xUnit-black?logo=Proxmox&logoColor=white)](https://xunit.net)
 [![UBUNTU](https://img.shields.io/badge/-Ubuntu-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com)
 [![Virtual Box](https://img.shields.io/badge/-VirtualBox-183A61?logo=VirtualBox&logoColor=white)](https://www.virtualbox.org)
 [![Vagrant](https://img.shields.io/badge/-Vagrant-1868F2?logo=Vagrant&logoColor=white)](https://www.vagrantup.com)
